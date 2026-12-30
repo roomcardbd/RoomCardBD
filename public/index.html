@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111318"><title>RoomCardBD — Room Card Codes</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/">ROOMCARD<span>BD</span></a><nav><button class="navbtn" data-view="shop">Store</button><button class="navbtn" data-view="orders">My Orders</button><button class="navbtn" data-view="admin">Admin</button></nav><div id="accountArea"><button class="btn small" id="authOpen">Login</button></div></header>
+<main>
+<section class="hero"><div class="eyebrow">PUBG MOBILE ROOM CARD CODES</div><h1>Get your room.<br><span>Start your match.</span></h1><p>Order securely and receive your codes in your RoomCardBD account.</p><a class="btn primary" href="#store">Browse codes</a><div class="hero-glow"></div></section>
+<section id="store" class="section"><div class="section-head"><div><div class="eyebrow">AVAILABLE INVENTORY</div><h2>Room Card Store</h2></div><div class="stock-pill"><i></i><b id="stockCount">—</b> available</div></div>
+<div class="product"><div class="product-icon">RC</div><div class="product-info"><span class="tag">DIGITAL CODE</span><h3>Room Card Code</h3><p>Choose how many codes you need. Your order will appear in My Orders.</p><div class="price" id="price">৳0 <small>/ code</small></div></div><div class="buybox"><label for="quantity">Quantity</label><div class="qty"><button id="minus" aria-label="Decrease">−</button><input id="quantity" type="number" min="1" max="100" value="1"><button id="plus" aria-label="Increase">+</button></div><div class="total">Total: <b id="total">৳0</b></div><button class="btn primary full" id="orderBtn">Order Now</button></div></div>
+<div class="notice">Orders are reviewed by the admin. Your codes will appear here after the order is marked Delivered.</div></section>
+<section id="orders" class="section hidden"><div class="eyebrow">CUSTOMER AREA</div><h2>My Orders</h2><div id="myOrders" class="panel"><p class="muted">Log in to see your orders.</p></div></section>
+<section id="admin" class="section hidden"><div class="eyebrow">RESTRICTED AREA</div><h2>Admin Dashboard</h2><div id="adminArea" class="panel"><p class="muted">Admin login required.</p></div></section>
+<section id="auth" class="section hidden"><div class="eyebrow">ACCOUNT ACCESS</div><h2 id="authTitle">Login</h2><div class="auth-card"><div class="tabs"><button class="tab active" id="loginTab">Login</button><button class="tab" id="registerTab">Create account</button></div><form id="authForm"><label id="nameLabel" class="hidden">Full name<input id="authName" autocomplete="name"></label><label>Email<input id="authEmail" type="email" required autocomplete="email"></label><label>Password<input id="authPassword" type="password" minlength="8" required autocomplete="current-password"></label><button class="btn primary full" id="authSubmit">Login</button></form><p id="authMessage" class="message"></p></div></section>
+</main>
+<footer><b>ROOMCARD<span>BD</span></b><p>Digital delivery • Customer account • Order history</p><small>Independent digital-code store. Not an official PUBG MOBILE website.</small></footer>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
